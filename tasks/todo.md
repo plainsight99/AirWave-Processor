@@ -26,7 +26,7 @@ Status: Phase 0 git and Phase 5 steps 1-2 done on request; the rest awaits go-ah
 - [ ] Run the Windows exe on a Windows machine; build and run on a Linux machine
 - [ ] Windows: icon inside the exe file, an installer, code signing
 - [ ] Lint: 20 clippy style warnings in the processing code, formatting not rustfmt's
-- [ ] Choose a licence for the project
+- [x] Choose a licence for the project (MIT)
 
 ## Phase 1: offline mode and real tests (foundation for everything else)
 

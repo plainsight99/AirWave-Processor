@@ -2,6 +2,7 @@
 name = "airwave-processor"
 version = "0.3.0"
 edition = "2021"
+license = "MIT"
 description = "FM/HD/streaming broadcast audio processor: a native desktop app for macOS, Windows and Linux"
 build = "build.rs"
 

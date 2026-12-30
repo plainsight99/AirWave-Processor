@@ -149,3 +149,7 @@ The processing was written as original code against a sheet of mechanics,
 [MECHANICS.md](MECHANICS.md), which records for every constant whether it was found in the
 program this app is modelled on, taken from that program's published manual, or estimated.
 Read it before distributing the app, so you know what your version is built on.
+
+## License
+
+[MIT](LICENSE)
