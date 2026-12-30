@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=AirWave Processor
+Comment=FM/HD/streaming broadcast audio processor
+Exec=airwave-processor
+Icon=airwave-processor
+Categories=AudioVideo;Audio;
+Terminal=false

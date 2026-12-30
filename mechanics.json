@@ -1,0 +1,482 @@
+{
+ "version": 1,
+ "values": [
+  {
+   "name": "MPX sample rate",
+   "group": "stereo generator",
+   "value": 192000,
+   "unit": "Hz",
+   "source": "float 0x141c61750 in function 0x140007af0"
+  },
+  {
+   "name": "pilot frequency",
+   "group": "stereo generator",
+   "value": 19000,
+   "unit": "Hz",
+   "source": "float 0x141c6173c in function 0x140004c60"
+  },
+  {
+   "name": "pilot phase step per MPX sample",
+   "group": "stereo generator",
+   "value": 0.0989583,
+   "source": "float 0x141c61758"
+  },
+  {
+   "name": "stereo subcarrier multiple of pilot",
+   "group": "stereo generator",
+   "value": 2,
+   "source": "function 0x140007af0"
+  },
+  {
+   "name": "RDS subcarrier multiple of pilot",
+   "group": "rds",
+   "value": 3,
+   "source": "function 0x140007af0"
+  },
+  {
+   "name": "RDS pilot cycles per bit",
+   "group": "rds",
+   "value": 16,
+   "source": "function 0x140007af0"
+  },
+  {
+   "name": "pre-emphasis 75",
+   "group": "final",
+   "value": 75,
+   "unit": "us",
+   "source": "CPreEmphasisGenerator ctor 0x14172ad10 (floats 75.0 / 50.0), gain fn 0x14172b0d0"
+  },
+  {
+   "name": "pre-emphasis 50",
+   "group": "final",
+   "value": 50,
+   "unit": "us",
+   "source": "CPreEmphasisGenerator ctor 0x14172ad10 (floats 75.0 / 50.0), gain fn 0x14172b0d0"
+  },
+  {
+   "name": "final limiter on pre-emphasized signal",
+   "group": "final",
+   "value": true,
+   "source": "string limited_preemp"
+  },
+  {
+   "name": "parametric EQ bands",
+   "group": "eq",
+   "value": 6,
+   "source": "strings EQ 1-3 / EQ 4-6"
+  },
+  {
+   "name": "multiband bands minimum",
+   "group": "multiband",
+   "value": 2,
+   "source": "manual: Intermediate Level (Multiband Setup)"
+  },
+  {
+   "name": "multiband bands maximum",
+   "group": "multiband",
+   "value": 7,
+   "source": "manual: Intermediate Level (Multiband Setup)"
+  },
+  {
+   "name": "5-band crossover 1",
+   "group": "multiband",
+   "value": 42,
+   "unit": "Hz",
+   "source": "manual: multi-band frequencies (between 36 and 48 Hz)"
+  },
+  {
+   "name": "5-band crossover 2",
+   "group": "multiband",
+   "value": 211,
+   "unit": "Hz",
+   "source": "manual: multi-band frequencies (between 196 and 227 Hz)"
+  },
+  {
+   "name": "5-band crossover 3",
+   "group": "multiband",
+   "value": 993,
+   "unit": "Hz",
+   "source": "manual: multi-band frequencies (between 924 and 1068 Hz)"
+  },
+  {
+   "name": "5-band crossover 4",
+   "group": "multiband",
+   "value": 4886,
+   "unit": "Hz",
+   "source": "manual: multi-band frequencies (between 4344 and 5496 Hz)"
+  },
+  {
+   "name": "2-band crossover",
+   "group": "multiband",
+   "value": 180,
+   "unit": "Hz",
+   "source": "manual: multi-band frequencies (between 135 and 240 Hz)"
+  },
+  {
+   "name": "7-band crossover 6",
+   "group": "multiband",
+   "value": 9777,
+   "unit": "Hz",
+   "source": "manual: multi-band frequencies (between 8492 and 11256 Hz)"
+  },
+  {
+   "name": "gate release slow-down factor",
+   "group": "agc",
+   "value": 3,
+   "source": "manual: Reading the Processing Meters"
+  },
+  {
+   "name": "Undo expander bands",
+   "group": "undo",
+   "value": 5,
+   "source": "manual: Understanding Undo"
+  },
+  {
+   "name": "declip level normal",
+   "group": "undo",
+   "value": 5,
+   "source": "manual: Understanding Undo"
+  },
+  {
+   "name": "Undo expander maximum ratio",
+   "group": "undo",
+   "value": 4,
+   "source": "manual: Understanding Undo"
+  },
+  {
+   "name": "auto balance integration choices",
+   "group": "auto balance",
+   "value": "3/10/30/60 s",
+   "source": "manual: Auto Balance"
+  },
+  {
+   "name": "channel loss timeout choices",
+   "group": "auto balance",
+   "value": "Off/3/10/30/60 s",
+   "source": "manual: Auto Balance"
+  },
+  {
+   "name": "multiband make-up gain",
+   "group": "multiband",
+   "value": 13,
+   "unit": "dB",
+   "estimated": true
+  },
+  {
+   "name": "music spectrum slope above 250 Hz",
+   "group": "multiband",
+   "value": -3.6,
+   "unit": "dB/oct",
+   "estimated": true
+  },
+  {
+   "name": "band limiter margin below full scale",
+   "group": "multiband",
+   "value": 1,
+   "unit": "dB",
+   "estimated": true
+  },
+  {
+   "name": "AGC detector window",
+   "group": "agc",
+   "value": 200,
+   "unit": "ms",
+   "estimated": true
+  },
+  {
+   "name": "Input AGC target",
+   "group": "agc",
+   "value": -18,
+   "unit": "dBFS",
+   "estimated": true
+  },
+  {
+   "name": "look-ahead",
+   "group": "final",
+   "value": 2,
+   "unit": "ms",
+   "estimated": true
+  },
+  {
+   "name": "FM ceiling",
+   "group": "final",
+   "value": -0.5,
+   "unit": "dBFS",
+   "estimated": true
+  },
+  {
+   "name": "pilot injection",
+   "group": "stereo generator",
+   "value": 9,
+   "unit": "%",
+   "estimated": true
+  },
+  {
+   "name": "RDS injection",
+   "group": "rds",
+   "value": 4,
+   "unit": "%",
+   "estimated": true
+  },
+  {
+   "name": "stereo enhancer target S/M at 100 %",
+   "group": "stereo",
+   "value": 0.7,
+   "estimated": true
+  },
+  {
+   "name": "Solar Plexus bass share where it backs off",
+   "group": "enhance",
+   "value": 0.35,
+   "estimated": true
+  },
+  {
+   "name": "soft clip knee",
+   "group": "clipper",
+   "value": 16000,
+   "source": "CSoftClipper ctor 0x1416fc740 / process 0x1416fc7c0"
+  },
+  {
+   "name": "soft clip ceiling",
+   "group": "clipper",
+   "value": 47148,
+   "source": "CSoftClipper ctor 0x1416fc740"
+  },
+  {
+   "name": "soft clip offset",
+   "group": "clipper",
+   "value": 14648,
+   "source": "CSoftClipper ctor 0x1416fc740"
+  },
+  {
+   "name": "soft clip factor A",
+   "group": "clipper",
+   "value": 19531,
+   "source": "CSoftClipper ctor 0x1416fc740"
+  },
+  {
+   "name": "soft clip factor B",
+   "group": "clipper",
+   "value": 48828,
+   "source": "CSoftClipper ctor 0x1416fc740"
+  },
+  {
+   "name": "band mix unity",
+   "group": "multiband",
+   "value": 256,
+   "source": "CMultibandMixer fn 0x1416fc650 (>> 8)"
+  },
+  {
+   "name": "AGC ratio",
+   "group": "agc",
+   "value": 2.0,
+   "unit": ":1",
+   "source": "CNewAgc ctor 0x1416fc8b0 (0x800 / 0x1000)"
+  },
+  {
+   "name": "AGC range",
+   "group": "agc",
+   "value": 18.06,
+   "unit": "dB",
+   "source": "CNewAgc ctor 0x1416fc8b0 (0x80000 .. 0x400000)"
+  },
+  {
+   "name": "auto balance block",
+   "group": "auto balance",
+   "value": 500,
+   "unit": "samples",
+   "source": "CAutoBalance ctor 0x14172169c"
+  },
+  {
+   "name": "auto balance gate",
+   "group": "auto balance",
+   "value": -50,
+   "unit": "LUFS",
+   "source": "CAutoBalance fn 0x141721bc0"
+  },
+  {
+   "name": "channel loss active above",
+   "group": "auto balance",
+   "value": -40,
+   "unit": "LUFS",
+   "source": "CAutoBalance fn 0x141721bc0"
+  },
+  {
+   "name": "channel loss on",
+   "group": "auto balance",
+   "value": 18,
+   "unit": "dB",
+   "source": "CAutoBalance fn 0x141721bc0"
+  },
+  {
+   "name": "channel loss off",
+   "group": "auto balance",
+   "value": 12,
+   "unit": "dB",
+   "source": "CAutoBalance fn 0x141721bc0"
+  },
+  {
+   "name": "balance engage step",
+   "group": "auto balance",
+   "value": 0.01,
+   "source": "CAutoBalance fn 0x141721bc0"
+  },
+  {
+   "name": "balance release step",
+   "group": "auto balance",
+   "value": 0.005,
+   "source": "CAutoBalance fn 0x141721bc0"
+  },
+  {
+   "name": "auto balance range",
+   "group": "auto balance",
+   "value": 6.0,
+   "unit": "dB",
+   "source": "CAutoBalance ctor 0x14172169c (float 6.0)"
+  },
+  {
+   "name": "RDS symbol",
+   "group": "rds",
+   "value": "one sine cycle per bit x (2*bit-1), differential",
+   "source": "fn 0x140007af0"
+  },
+  {
+   "name": "phase scrambler",
+   "group": "input",
+   "value": "FFT 512 (program); all-pass blend in this build",
+   "estimated": true
+  },
+  {
+   "name": "stations",
+   "group": "system",
+   "value": 6,
+   "estimated": true
+  },
+  {
+   "name": "expander_gain_floor",
+   "group": "input conditioning",
+   "value": 12.04,
+   "unit": "dB",
+   "source": "CNoisegate ctor 0x1416fb0a0 (floor 0x400/0x1000)"
+  },
+  {
+   "name": "mpx_power_audio_scale",
+   "group": "stereo generator",
+   "value": 0.455,
+   "unit": "x",
+   "source": "CMpxPowerCalc 0x141704fe0, float 0x141ce2a0c"
+  },
+  {
+   "name": "mpx_power_offset",
+   "group": "stereo generator",
+   "value": 14.9342,
+   "unit": "dB",
+   "source": "fn 0x141705440, double 0x141ce2a18"
+  },
+  {
+   "name": "soft_clip_full_scale",
+   "group": "final",
+   "value": 32768,
+   "unit": "program units",
+   "estimated": true
+  },
+  {
+   "name": "bass_clip_residue_corner",
+   "group": "final",
+   "value": 150,
+   "unit": "Hz",
+   "estimated": true
+  },
+  {
+   "name": "pilot_level_max",
+   "group": "stereo generator",
+   "value": 20.0,
+   "unit": "%",
+   "source": "sub_1413631e0 (max 200 at scale 10)"
+  },
+  {
+   "name": "demod_clip_default",
+   "group": "stereo generator",
+   "value": 150.0,
+   "unit": "%",
+   "source": "sub_1413631e0 (default 0x96)"
+  },
+  {
+   "name": "mono_bass_default",
+   "group": "stereo generator",
+   "value": 100,
+   "unit": "Hz",
+   "source": "sub_1413631e0 (default 0x64)"
+  },
+  {
+   "name": "mpx_power_limit_min",
+   "group": "stereo generator",
+   "value": -3.0,
+   "unit": "dBr",
+   "source": "sub_141364480 (-30 at scale 10)"
+  },
+  {
+   "name": "mpx_power_limit_max",
+   "group": "stereo generator",
+   "value": 9.0,
+   "unit": "dBr",
+   "source": "sub_141364480 (90 at scale 10)"
+  },
+  {
+   "name": "auto_pilot_sense_step",
+   "group": "stereo generator",
+   "value": 0.2,
+   "unit": "dB per step",
+   "estimated": true
+  },
+  {
+   "name": "rds_level_max",
+   "group": "stereo generator",
+   "value": 15.0,
+   "unit": "%",
+   "source": "sub_14136bdf0 (rds_level max 150 at scale 10)"
+  },
+  {
+   "name": "rds_level_default",
+   "group": "stereo generator",
+   "value": 4.0,
+   "unit": "%",
+   "source": "sub_14136bdf0 (rds_level default 40 at scale 10)"
+  },
+  {
+   "name": "gate_threshold_min",
+   "group": "processing",
+   "value": -90.0,
+   "unit": "dBFS",
+   "source": "control setup 0x1416d9000-0x1416e0000 (gating_threshold, mb_gating_threshold)"
+  },
+  {
+   "name": "stereo_enhancer_max_gain",
+   "group": "processing",
+   "value": 18.0,
+   "unit": "dB",
+   "source": "control setup 0x1416dc700 (stereo_enhancer_max_gain max 18)"
+  },
+  {
+   "name": "mb_comp_range_max",
+   "group": "processing",
+   "value": 25.0,
+   "unit": "dB",
+   "source": "control setup (mbcomp_range max 25)"
+  },
+  {
+   "name": "mb_comp_sidechain_delay_max",
+   "group": "processing",
+   "value": 40.0,
+   "unit": "ms",
+   "source": "control setup (mbcomp_sidechain_delay max 40)"
+  },
+  {
+   "name": "peq_bandwidth_max",
+   "group": "processing",
+   "value": 4.0,
+   "unit": "oct",
+   "estimated": true
+  }
+ ]
+}
